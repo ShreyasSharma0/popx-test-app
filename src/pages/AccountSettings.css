@@ -1,0 +1,111 @@
+.settings-screen {
+  flex: 1;
+  min-height: 100vh;
+  background: #F7F8F9;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Header ── */
+.settings-header {
+  background: #ffffff;
+  border-bottom: 1px solid #E5E7EB;
+  padding: 20px 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.settings-heading {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1D2226;
+}
+
+/* ── Body ── */
+.settings-body {
+  padding: 20px;
+}
+
+/* ── Profile row ── */
+.profile-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+/* ── Avatar ── */
+.avatar-wrap {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.avatar-img {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  display: block;
+}
+
+.avatar-edit {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 24px;
+  height: 24px;
+  background: #6C25FF;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: opacity 0.15s;
+  padding: 0;
+}
+
+.avatar-edit:hover {
+  opacity: 0.85;
+}
+
+/* ── Name / email ── */
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.profile-name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1D2226;
+}
+
+.profile-email {
+  font-size: 0.85rem;
+  color: #1D2226;
+  opacity: 0.75;
+}
+
+/* ── Bio ── */
+.profile-bio {
+  font-size: 0.875rem;
+  color: #1D2226;
+  line-height: 1.65;
+  margin-bottom: 2rem;
+}
+
+/* ── Dividers ── */
+.divider-dashed {
+  border: none;
+  border-top: 1.5px dashed #D1D5DB;
+}
+
+/* ── Footer ── */
+.settings-footer {
+  margin-top: auto;
+  height: 80px;
+  border-top: 1.5px dashed #D1D5DB;
+}

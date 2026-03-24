@@ -1,0 +1,73 @@
+.welcome-screen {
+  flex: 1;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 24px 52px 24px;
+  background: #F7F8F9;
+}
+
+.welcome-content {
+  margin-bottom: 2.4rem;
+}
+
+.welcome-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1D2226;
+  margin-bottom: 0.65rem;
+  line-height: 1.2;
+}
+
+.welcome-subtitle {
+  color: #6C6C6C;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.welcome-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.btn-primary {
+  width: 100%;
+  background: #6C25FF;
+  color: #fff;
+  padding: 16px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+  transition: opacity 0.15s, transform 0.1s;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
+
+.btn-secondary {
+  width: 100%;
+  background: #CEBAFB;
+  color: #1D2226;
+  padding: 16px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+  transition: opacity 0.15s, transform 0.1s;
+}
+
+.btn-secondary:hover {
+  opacity: 0.88;
+}
+
+.btn-secondary:active {
+  transform: scale(0.98);
+}

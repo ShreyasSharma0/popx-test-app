@@ -1,0 +1,10 @@
+.phone-container {
+  width: 390px;
+  min-height: 100vh;
+  background: #F7F8F9;
+  position: relative;
+  overflow-x: hidden;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
